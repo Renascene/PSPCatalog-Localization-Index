@@ -1,17 +1,12 @@
 {
   "schemaVersion": 1,
+  "title": "RENASCENE Translation Patch Pack",
   "updated": "2026-12-27",
   "sources": [
     {
-      "id": "renascene-translation-patch-pack",
-      "title": "RENASCENE Translation Patch Pack",
-      "description": "Translation patches for PSP games.",
-      "links": [
-        {
-          "label": "RENASCENE",
-          "url": "https://renascene.com/"
-        }
-      ],
+      "id": "mediafire-streetcreed",
+      "title": "MediaFire (streetcreed)",
+      "url": "https://www.mediafire.com/folder/ywr0hftbq72kq/",
       "counts": [
         {
           "label": "RUS Patch",
