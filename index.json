@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "updated": "2026-12-27",
+  "sources": [
+    {
+      "id": "renascene-translation-patch-pack",
+      "title": "RENASCENE Translation Patch Pack",
+      "description": "Translation patches for PSP games.",
+      "links": [
+        {
+          "label": "RENASCENE",
+          "url": "https://renascene.com/"
+        }
+      ],
+      "counts": [
+        {
+          "label": "RUS Patch",
+          "count": 326
+        },
+        {
+          "label": "ENG Patch",
+          "count": 300
+        }
+      ],
+      "updated": "2026-12-27"
+    }
+  ]
+}
