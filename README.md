@@ -1,6 +1,6 @@
 # PSPCatalog Localization Sources Index
 
-This repository contains the public, English-only source index used by the PSPCatalog Localization settings.
+This repository contains the public, source index used by the "RENASCENE Legacy: PSP" localization settings.
 
 ## Files
 
