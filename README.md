@@ -12,16 +12,13 @@ This repository contains the public, English-only source index used by the PSPCa
 ```json
 {
   "schemaVersion": 1,
+  "title": "RENASCENE Translation Patch Pack",
   "updated": "YYYY-MM-DD",
   "sources": [
     {
       "id": "unique-source-id",
-      "title": "Public source title",
-      "description": "Short English description.",
-      "links": [
-        { "label": "Primary", "url": "https://example.com/patches" },
-        { "label": "Mirror", "url": "https://example.org/patches" }
-      ],
+      "title": "Source title",
+      "url": "https://example.com/patches",
       "counts": [
         { "label": "RUS Patch", "count": 326 },
         { "label": "ENG Patch", "count": 300 }
@@ -32,4 +29,4 @@ This repository contains the public, English-only source index used by the PSPCa
 }
 ```
 
-`sources`, `links`, and `counts` are arrays. Add as many sources as needed; each source can have multiple links and any number of labeled counters.
+Each source has exactly one `url`. `sources` and `counts` are arrays; each source can have any number of labeled counters.
