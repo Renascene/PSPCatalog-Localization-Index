@@ -22,7 +22,7 @@ This repository contains the public, source index used by the "RENASCENE Legacy:
       "counts": [
         { "label": "RUS Patch", "count": 326 },
         { "label": "ENG Patch", "count": 300 }
-      ],
+      ]
     }
   ]
 }
