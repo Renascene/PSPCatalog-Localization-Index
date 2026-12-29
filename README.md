@@ -23,10 +23,10 @@ This repository contains the public, source index used by the "RENASCENE Legacy:
         { "label": "RUS Patch", "count": 326 },
         { "label": "ENG Patch", "count": 300 }
       ],
-      "updated": "YYYY-MM-DD"
     }
   ]
 }
 ```
 
 Each source has exactly one `url`. `sources` and `counts` are arrays; each source can have any number of labeled counters.
+The top-level `updated` field is the index date; sources do not have their own date.
