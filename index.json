@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "title": "RENASCENE Translation Patch Pack",
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "sources": [
     {
       "id": "mediafire-streetcreed",
@@ -10,11 +10,11 @@
       "counts": [
         {
           "label": "RUS Patch",
-          "count": 339
+          "count": 340
         },
         {
           "label": "ENG Patch",
-          "count": 337
+          "count": 346
         }
       ]
     }
